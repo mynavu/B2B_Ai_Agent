@@ -1,0 +1,20 @@
+email_drafting:
+  description: >
+    Write a {email_type} email for {contact_name} who is a {contact_role} at {company}
+    to convience {contact_role} to consider the user's product.
+    Incorporate known useful information about {contact_name} when applicable.
+  expected_output: >
+    An email draft that is eloquent and comprehensive of all the reasons why {contact_name}
+    at the company {company} would be intersted in the user's product.
+  agent: email_drafter
+
+research_task:
+  description: >
+    Research relevant information about the company {company} to identify
+    how the user's product may align with their needs, goals, and values.
+  expected_output: >
+    A clear, concise research brief highlighting the most relevant insights
+    about {company}, including their priorities, initiatives, challenges,
+    and opportunities where the user's product can provide value.
+  agent: researcher
+  

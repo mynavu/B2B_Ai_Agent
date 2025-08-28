@@ -1,0 +1,128 @@
+[
+  {
+    "company": "Tesla",
+    "employees": [
+      {
+        "name": "Susan Smith",
+        "role": "Project Manager",
+        "email": "susan.smith@tesla.com",
+        "note": "Met at a tech convention, interested in Adobe Acrobat for handling design reports."
+      },
+      {
+        "name": "Johnny Ive",
+        "role": "Frontend Engineer",
+        "email": "johnny.ive@tesla.com",
+        "note": "Exploring Adobe XD for UI prototyping."
+      }
+    ],
+    "metadata": {
+      "last_updated": "2025-08-26",
+      "source": "internal_hr"
+    }
+  },
+  {
+    "company": "Meta",
+    "employees": [
+      {
+        "name": "Jack Donnie",
+        "role": "Founding Engineer",
+        "email": "jack.donnie@meta.com",
+        "note": "Curious about integrating Adobe Firefly for generative design."
+      },
+      {
+        "name": "Jensen Ng",
+        "role": "Chief Technical Officer",
+        "email": "jensen.ng@meta.com",
+        "note": "Interested in Adobe Sensei for AI-driven workflows."
+      }
+    ],
+    "metadata": {
+      "last_updated": "2025-08-26",
+      "source": "linkedin"
+    }
+  },
+  {
+    "company": "Cluely",
+    "employees": [
+      {
+        "name": "Roy Lee",
+        "role": "Founder",
+        "email": "roy.lee@cluely.com",
+        "note": "Discussed Adobe Illustrator for brand identity design."
+      },
+      {
+        "name": "Daniel Mints",
+        "role": "Chief Marketing Officer",
+        "email": "daniel.mints@cluely.com",
+        "note": "Uses Adobe Premiere Pro for campaign video editing."
+      }
+    ],
+    "metadata": {
+      "last_updated": "2025-08-26",
+      "source": "linkedin"
+    }
+  },
+  {
+    "company": "Spotify",
+    "employees": [
+      {
+        "name": "Anna Torres",
+        "role": "Creative Director",
+        "email": "anna.torres@spotify.com",
+        "note": "Exploring Adobe After Effects for motion graphics in campaigns."
+      },
+      {
+        "name": "David Kim",
+        "role": "UX Researcher",
+        "email": "david.kim@spotify.com",
+        "note": "Looking into Adobe XD for usability testing."
+      }
+    ],
+    "metadata": {
+      "last_updated": "2025-08-28",
+      "source": "referral"
+    }
+  },
+  {
+    "company": "Shopify",
+    "employees": [
+      {
+        "name": "Maya Patel",
+        "role": "Head of E-commerce Strategy",
+        "email": "maya.patel@shopify.com",
+        "note": "Interested in Adobe Analytics for tracking online customer journeys."
+      },
+      {
+        "name": "Tom Richards",
+        "role": "Lead Designer",
+        "email": "tom.richards@shopify.com",
+        "note": "Discussed Adobe Photoshop for product catalog imagery."
+      }
+    ],
+    "metadata": {
+      "last_updated": "2025-08-28",
+      "source": "conference_meeting"
+    }
+  },
+  {
+    "company": "Netflix",
+    "employees": [
+      {
+        "name": "Elena Garcia",
+        "role": "Post-Production Supervisor",
+        "email": "elena.garcia@netflix.com",
+        "note": "Interested in Adobe Premiere Pro for editing workflows."
+      },
+      {
+        "name": "Marcus Lee",
+        "role": "Art Director",
+        "email": "marcus.lee@netflix.com",
+        "note": "Exploring Adobe Lightroom for color grading consistency."
+      }
+    ],
+    "metadata": {
+      "last_updated": "2025-08-28",
+      "source": "film_festival"
+    }
+  }
+]
